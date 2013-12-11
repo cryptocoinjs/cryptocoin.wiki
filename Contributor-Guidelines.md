@@ -16,6 +16,8 @@ Effective JavaScript
 
 ### Indentation
 
+#### Two Spaces
+
 Two spaces. No negotiation on this one.
 
 ```js
@@ -28,7 +30,31 @@ if (true) {
 }
 ```
 
-minimize levels of indent...
+#### Minimize Indentation Levels / Early Returns Encouraged
+
+Early returns can increase readability. Remember principle #3? 
+
+Don't do this:
+
+```js
+fs.readFile('/no/way/jose.txt', function(err, file) {
+  if (err) {
+    console.error(err);	
+  } else {
+    //do something else	
+  }
+});
+```
+
+Do this instead (if possible):
+
+```js
+fs.readFile('/no/way/jose.txt', function(err, file) {
+  if (err) return console.error(err);
+  //do something else	
+});
+```
+
 
 ### Semicolons
 
@@ -39,7 +65,6 @@ Further reading:
 - http://dailyjs.com/2012/04/19/semicolons/
 - http://blog.izs.me/post/2353458699/an-open-letter-to-javascript-leaders-regarding
 - http://inimino.org/~inimino/blog/javascript_semicolons
-
 
 
 
