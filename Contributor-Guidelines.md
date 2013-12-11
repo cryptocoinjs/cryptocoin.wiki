@@ -67,4 +67,8 @@ Further reading:
 - http://inimino.org/~inimino/blog/javascript_semicolons
 
 
+Licensing
+----------
+
+By contributing, you implicitly agree that all code that you contribute will be licensed under MIT. The only exception to this rule is that if you leverage a 3rd party library that is licensed in some other manner. Examples: code from CryptoJS, Stanford JavaScript Library, etc.
 
