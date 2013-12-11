@@ -145,15 +145,21 @@ num2 = '343.22 hi'; //expected, 343.22
 
 **integer:**
 ```js
-var num = ~~"3433.22; //this is acceptable as well
-num = parseInt("3433.22", 10); //<-- preferred
+var num = ~~'3433.22'; //this is acceptable as well
+num = parseInt('3433.22', 10); //<-- preferred
 ```
 
 **bool:**
 ```js
-var b = !!"4"; //true
-var c = !!"0"; //false
+var b = !!'4'; //true
+var c = !!'0'; //false
 ```
+
+
+
+### Quotes
+
+Prefer `'` instead of `"`. This makes it easier to embed HTML. The obvious exception is that if your string needs to actually contain `'` character.
 
 
 
