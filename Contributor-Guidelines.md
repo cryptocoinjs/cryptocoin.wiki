@@ -14,7 +14,14 @@ Principles
 Effective JavaScript
 --------------------
 
+### Compatibility
+
+We are not interested in supporting legacy browsers. [ES5](http://en.wikipedia.org/wiki/ECMAScript) target should be satisfactory. This pretty much includes all modern browsers and > IE9.
+
+
+
 ### Indentation
+
 
 #### Two Spaces
 
@@ -65,6 +72,25 @@ Further reading:
 - http://dailyjs.com/2012/04/19/semicolons/
 - http://blog.izs.me/post/2353458699/an-open-letter-to-javascript-leaders-regarding
 - http://inimino.org/~inimino/blog/javascript_semicolons
+
+
+
+### Naming
+
+(straight from Google's reference, except for the caveat on file names)
+
+In general, use functionNamesLikeThis, variableNamesLikeThis, ClassNamesLikeThis, EnumNamesLikeThis, methodNamesLikeThis, CONSTANT_VALUES_LIKE_THIS, foo.namespaceNamesLikeThis.bar, and filenameslikethis.js. If you need to break up a long file name, use `-` and not `_` or different cases.
+
+
+
+### Other JavaScript Style Guides
+
+These other guides are very popular. They differ slightly.
+
+1. https://github.com/airbnb/javascript
+2. http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml
+3. https://github.com/rwaldron/idiomatic.js
+
 
 
 Licensing
