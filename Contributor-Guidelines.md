@@ -83,6 +83,80 @@ In general, use `functionNamesLikeThis`, `variableNamesLikeThis`, `ClassNamesLik
 
 
 
+### Parenthesis, Commas, and Spaces
+
+No spacing before or after parenthesis. Spaces after commas in methods.
+
+Don't do this:
+
+```js
+//NO
+someFunc( 10, 20 );
+
+//NO
+function someFunc ( n, m ) {
+  console.log( 'too many spaces' );
+}
+```
+
+Do this:
+
+```js
+//NO
+someFunc(10, 20);
+
+//NO
+function someFunc(n, m) {
+  console.log( 'too many spaces' );
+}
+```
+
+
+### Type Coercion
+
+Terse code is encouraged IF its behavior is well defined. For example:
+
+Prefer `===` and `!==`. Only use `==` and `!=` where it makes sense.
+
+**null/undefined:**
+```js
+//this is good
+function something(input) {
+  if (input == null) { //this is acceptable terse way to check for `null` and `undefined`
+    //do something
+  }
+}
+```
+
+**typeof:**
+```js
+//typeof always returns a string, no need for ===
+if (typeof val == 'string') //this is good
+```
+
+**float:**
+```js
+var num = +'3433.22'; //this is acceptable as it's well known
+num = parseFloat('3433.22'); //<--- probably preferred
+
+var num2 = +'343.22 hi'; //be careful though, NaN
+num2 = '343.22 hi'; //expected, 343.22
+```
+
+**integer:**
+```js
+var num = ~~"3433.22; //this is acceptable as well
+num = parseInt("3433.22", 10); //<-- preferred
+```
+
+**bool:**
+```js
+var b = !!"4"; //true
+var c = !!"0"; //false
+```
+
+
+
 ### Other JavaScript Style Guides
 
 These other guides are very popular. They differ slightly.
@@ -97,4 +171,3 @@ Licensing
 ----------
 
 By contributing, you implicitly agree that all code that you contribute will be licensed under MIT. The only exception to this rule is that if you leverage a 3rd party library that is licensed in some other manner. Examples: code from CryptoJS, Stanford JavaScript Library, etc.
-
