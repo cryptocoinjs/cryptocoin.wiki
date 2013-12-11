@@ -175,5 +175,9 @@ These other guides are very popular. They differ slightly.
 
 Licensing
 ----------
-
 By contributing, you implicitly agree that all code that you contribute will be licensed under MIT. The only exception to this rule is that if you leverage a 3rd party library that is licensed in some other manner. Examples: code from CryptoJS, Stanford JavaScript Library, etc.
+
+
+Living Document
+---------------
+Finally, I will have no doubt made some mistakes and boneheaded decisions here. If it makes sense to change any of these rules, let's discuss. The goal is to try to encourage code that's generally accepted by most JavaScript developers as clean and readable.
