@@ -112,10 +112,10 @@ function someFunc ( n, m ) {
 Do this:
 
 ```js
-//NO
+//YES
 someFunc(10, 20);
 
-//NO
+//YES
 function someFunc(n, m) {
   console.log( 'too many spaces' );
 }
