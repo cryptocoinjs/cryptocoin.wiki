@@ -7,8 +7,8 @@ Principles
 3. Code is the enemy. Lines of code should be reduced as much as possible. [The best code is no code at all](http://www.codinghorror.com/blog/2007/05/the-best-code-is-no-code-at-all.html) and [Size is the enemy](http://www.codinghorror.com/blog/2007/12/size-is-the-enemy.html). This is probably the most important principle.
 4. Organize according to the UNIX philosophy: small and simple modules that do one thing well. Take into consideration the [Single Responsibility Principle](http://en.wikipedia.org/wiki/Single_responsibility_principle)
 5. All code in this project should look like one person wrote it. We have a lot of work in this area.
-6. Code should be documented (not auto-generated).
-7. Tests should be implemented. 
+6. Code should be documented (not auto-generated). But it should not be "documented" in the actual code. Documentation should emphasize usage examples and not so much API interface signatures. It's not that API docs are bad, they should just be made lower priority when compared to usage examples.
+7. Tests should be implemented. **Working code and tests are far more important than documentation.** 
 
 
 Effective JavaScript
@@ -80,6 +80,14 @@ Further reading:
 (straight from Google's reference, except for the caveat on file names)
 
 In general, use `functionNamesLikeThis`, `variableNamesLikeThis`, `ClassNamesLikeThis`, `EnumNamesLikeThis`, `methodNamesLikeThis`, `CONSTANT_VALUES_LIKE_THIS`, `foo.namespaceNamesLikeThis.bar`, and `filenameslikethis.js`. If you need to break up a long file name, use `-` and not `_` or different cases.
+
+
+
+### Comments
+
+It's more important to comment why something was done than to comment what is done. If you have to comment what the code does, it may not be clear enough. Don't go overboard though with Java style verbosity.
+
+**JSDoc is not acceptable.** It completely violates principle #3 and just adds noise. Generating documentation from code is lazy practice and poor behavior.
 
 
 
@@ -160,6 +168,11 @@ var c = !!'0'; //false
 ### Quotes
 
 Prefer `'` instead of `"`. This makes it easier to embed HTML. The obvious exception is that if your string needs to actually contain `'` character.
+
+
+### Properties
+
+Do not use `setFoo` and `getFoo` notation. Leverage ES5 properties.
 
 
 
