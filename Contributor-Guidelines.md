@@ -91,6 +91,7 @@ It's more important to comment why something was done than to comment what is do
 
 **JSDoc is not acceptable.** It completely violates principle #3 and just adds noise. Generating documentation from code is lazy practice and poor behavior.
 
+As far as the format of comments, there isn't any explicit style as of this moment. Use what works best for you. Style will develop organically.
 
 
 ### Parenthesis, Commas, and Spaces
@@ -117,7 +118,7 @@ someFunc(10, 20);
 
 //YES
 function someFunc(n, m) {
-  console.log( 'too many spaces' );
+  console.log('too many spaces');
 }
 ```
 
@@ -174,7 +175,9 @@ Prefer `'` instead of `"`. This makes it easier to embed HTML. The obvious excep
 
 ### Properties
 
-Do not use `setFoo` and `getFoo` notation. Leverage ES5 properties.
+Do not use `setFoo` and `getFoo` notation. Leverage ES5 properties. 
+
+Use [`Object.defineProperty()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty).
 
 
 
