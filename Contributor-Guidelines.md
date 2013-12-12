@@ -1,8 +1,11 @@
 Contents
 --------
-1. [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
-2. [Principles](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Principles)
-3. [Effective JavaScript](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Principles)
+1. [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#purpose)
+2. [Principles](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#principles)
+3. [Repository Management](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#repository-management)
+4. [Effective JavaScript](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#effective-javascript)
+5. [Licensing](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#licensing)
+6. [Living Document](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#living-document)
 
 Purpose
 -------
