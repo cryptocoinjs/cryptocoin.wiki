@@ -7,10 +7,14 @@ Contents
 5. [Licensing](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#licensing)
 6. [Living Document](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#living-document)
 
+
+
 Purpose
 -------
 
 This guide is a brief reference to how code should be written for CryptocoinJS. This applies to members and contributors.
+
+
 
 Principles
 ----------
@@ -23,6 +27,94 @@ Principles
 7. Tests should be implemented. **Working code and tests are far more important than documentation.** 
 
 
+Repository Management
+---------------------
+
+### Creating
+
+Each new repository should contain the following file structure to start:
+
+```
+.
+├── CHANGELOG.md
+├── LICENSE
+├── README.md
+└── test/
+
+1 directory, 3 files
+```
+
+
+### Versioning
+
+Each package should loosely comply with the [semver](http://semver.org/) guidelines. Here's the slightly modified summary:
+
+> Given a version number MAJOR.MINOR.PATCH, increment the:
+>
+> MAJOR version when you make MAJOR incompatible API changes,
+> MINOR version when you make minor incompatible changes, and
+> PATCH version when you make backwards-compatible bug fixes.
+
+This is how most Node.js package developers operate. If my interpretation is off, please alert me.
+
+
+### Git
+
+When preparing a release, make sure everything is committed but the `CHANGELOG.md`, `package.json`, `bower.json`, and `component.json` files are committed. The only changes should be the `version` number in the package files. Then commit like:
+
+```sh
+git add CHANGELOG.md package.json bower.json component.json
+git commit -m  x.y.z #whatever the version number is (no v prefix!!)
+```
+
+It's very important to tag!
+
+```sh
+git tag -a x.y.z #no v prefix!
+```
+
+Your default editor will open, make sure to paste in the latest CHANGELOG information including the version and date.
+
+Don't forget to push to Github and publish to NPM:
+
+```sh
+git push && git push --tags
+npm publish
+```
+
+
+### CHANGELOG management
+
+The changelog should contain anything significant about the update. This includes any references to issues, issues closed, bugs fixed, new features, etc. 
+
+Please follow these guidelines:
+
+1. It should not just be a copy and paste of all of the commit output. The changelog is for consumers of our software and not developers of the software.
+2. It should not be vague. "A few tweaks and bug fixes is not acceptable." If all software packages had changelogs, the software world would have less bugs, so let's do a our part.
+3. It doesn't have to be overly detailed, a brief sentence is fine for each change. References to issues are very helpful.
+4. If your commit is helpful for a changelog, by all means include it. 
+
+Example of preferable format:
+```markdown
+0.0.1 / 2013-11-05
+------------------
+- implemented method `foo()`.
+- fixed a bug that prevented method `bar()` from outputting. Closes #23  //<-- Github automatically links to the issue in the release page
+```
+
+also acceptable:
+
+```markdown
+## 0.0.1 / 2013-11-05
+
+- implemented method `foo()`.
+- fixed a bug that prevented method `bar()` from outputting. Closes #23  //<-- Github automatically links to the issue in the release page
+```
+
+Make sure the headings contain the version number and date. Date should be in the form of `YYYY-MM-dd`.
+
+
+
 Effective JavaScript
 --------------------
 
@@ -30,6 +122,7 @@ Effective JavaScript
 
 We are not interested in supporting legacy browsers. [ES5](http://en.wikipedia.org/wiki/ECMAScript) target should be satisfactory. This pretty much includes all modern browsers and > IE9.
 
+CommonJS and `script` tag support only. AMD is not welcome at this time. Package manager priority should be given to Node.js and `package.json`. [Component](https://github.com/component/component) and [Bower](https://github.com/bower/bower) should be considered, but not prioritized. [Tin](https://github.com/jprichardson/tin) makes managing these package files a little less painful.
 
 
 ### Indentation
@@ -211,4 +304,3 @@ By contributing, you implicitly agree that all code that you contribute will be 
 Living Document
 ---------------
 The goal is to try to encourage code that's generally accepted by most JavaScript developers as clean and readable. As such, I will have no doubt made some mistakes and boneheaded decisions here. If it makes sense to change any of these rules, let's discuss. This document may be subject to change.
-
