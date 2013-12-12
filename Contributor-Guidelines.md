@@ -1,3 +1,11 @@
+Contents
+--------
+- [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
+
+
+Purpose
+-------
+
 This guide is a brief reference to how code should be written for CryptocoinJS. This applies to members and contributors.
 
 Principles
