@@ -1,7 +1,8 @@
 Contents
 --------
-### [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
-
+1. [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
+2. [Principles](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Principles)
+3. [Effective JavaScript](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Principles)
 
 Purpose
 -------
