@@ -1,6 +1,6 @@
 Contents
 --------
-- [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
+### [Purpose](https://github.com/cryptocoinjs/cryptocoin/wiki/Contributor-Guidelines#Purpose)
 
 
 Purpose
