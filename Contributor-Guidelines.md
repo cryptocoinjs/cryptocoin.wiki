@@ -125,6 +125,12 @@ We are not interested in supporting legacy browsers. [ES5](http://en.wikipedia.o
 CommonJS and `script` tag support only. AMD is not welcome at this time. Package manager priority should be given to Node.js and `package.json`. [Component](https://github.com/component/component) and [Bower](https://github.com/bower/bower) should be considered, but not prioritized. [Tin](https://github.com/jprichardson/tin) makes managing these package files a little less painful.
 
 
+
+### Testing
+
+Tests are critical to building and maintaining working software. Tests should be seen as a contract between the software and expectations. Tests yield dividends in the long run. Currently [Mocha](http://visionmedia.github.io/mocha/) is the preferred test runner with the [BDD interface](http://visionmedia.github.io/mocha/#interfaces). Most of the tests are using the [Terst](https://github.com/jprichardson/terst) testing library. I prefer this because it's extremely terse and is still very readable without being overly verbose. However, [chai](http://chaijs.com/) would be an acceptable alternative.
+
+ 
 ### Indentation
 
 
