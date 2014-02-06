@@ -185,20 +185,20 @@
 	<g>
 		
 			<use xlink:href="#Tree_Node"  width="134" height="71" x="-67" y="-71" transform="matrix(1 0 0 -1 311 544.3933)" overflow="visible"/>
-		<text transform="matrix(1 0 0 1 283.9937 562.0144)" font-family="'Museo-500'" font-size="16">sha256</text>
-		<text transform="matrix(1 0 0 1 282.0498 596.0144)" font-family="'MuseoSans-100'" font-size="16">SHA256</text>
+		<text transform="matrix(1 0 0 1 253.0664 562.0144)" font-family="'Museo-500'" font-size="16">crypto-hashing</text>
+		<text transform="matrix(1 0 0 1 282.0498 588.0144)"><tspan x="0" y="0" font-family="'MuseoSans-100'" font-size="16">SHA256</tspan><tspan x="-13.64" y="19.2" font-family="'MuseoSans-100'" font-size="16">RIPEMD160</tspan></text>
+	</g>
+	<g>
+		
+			<use xlink:href="#Tree_Node"  width="134" height="71" x="-67" y="-71" transform="matrix(1 0 0 -1 311 631.3933)" overflow="visible"/>
+		<text transform="matrix(1 0 0 1 259.1465 649.0144)" font-family="'Museo-500'" font-size="16">crypto-binary</text>
+		<text transform="matrix(1 0 0 1 254.4663 675.0144)"><tspan x="0" y="0" font-family="'MuseoSans-100'" font-size="16">MessageBuilder</tspan><tspan x="2.792" y="19.2" font-family="'MuseoSans-100'" font-size="16">MessageParser</tspan></text>
 	</g>
 	<g>
 		
 			<use xlink:href="#Tree_Node"  width="134" height="71" x="-67" y="-71" transform="matrix(1 0 0 -1 452 544.3933)" overflow="visible"/>
 		<text transform="matrix(1 0 0 1 434.1616 562.0144)" font-family="'Museo-500'" font-size="16">bs64</text>
 		<text transform="matrix(1 0 0 1 433.0977 596.0144)" font-family="'MuseoSans-100'" font-size="16">BS64</text>
-	</g>
-	<g>
-		
-			<use xlink:href="#Tree_Node"  width="134" height="71" x="-67" y="-71" transform="matrix(1 0 0 -1 311 632.3933)" overflow="visible"/>
-		<text transform="matrix(1 0 0 1 270.4263 650.0144)" font-family="'Museo-500'" font-size="16">ripemd160</text>
-		<text transform="matrix(1 0 0 1 268.4102 684.0144)" font-family="'MuseoSans-100'" font-size="16">RIPEMD160</text>
 	</g>
 	<g>
 		
@@ -228,7 +228,7 @@
 		
 			<use xlink:href="#Tree_Node"  width="134" height="71" x="-67" y="-71" transform="matrix(1 0 0 -1 593 807.3933)" overflow="visible"/>
 		<text transform="matrix(1 0 0 1 566.4807 825.0144)" font-family="'Museo-500'" font-size="16">ecurve</text>
-		<text transform="matrix(1 0 0 1 551.3605 859.0144)" font-family="'MuseoSans-100'" font-size="16">ECCurveFp</text>
+		<text transform="matrix(1 0 0 1 551.3605 851.0144)"><tspan x="0" y="0" font-family="'MuseoSans-100'" font-size="16">ECCurveFp</tspan><tspan x="2.76" y="19.2" font-family="'MuseoSans-100'" font-size="16">ECPointFp</tspan></text>
 	</g>
 	<g>
 		
